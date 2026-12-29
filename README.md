@@ -1,3 +1,3 @@
 # btw-my-hushbandd
-
+MANEPEAR, FLAMEFRAGS, REDDOONS, GHOST SIMON RILLEY (my favorite), ...
 *"HIHIHIHI"*
